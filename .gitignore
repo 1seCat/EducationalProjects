@@ -1,0 +1,11 @@
+# IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Артефакты выполнения (сохранение игры)
+save.json
